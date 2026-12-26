@@ -27,7 +27,7 @@ app.use(cookieParser())
 // Authentication routes
 app.use('/api/auth', authRoutes)
 app.use('/api/payment', paymentRoutes)
-app.get('*', (req, res) => { res.sendFile(path.join(__dirname, '../dist', 'index.html')); });
+
 
 // Get the currently logged-in user
 app.get('/api/auth/me', authMiddleware, async (req, res) => {
@@ -249,5 +249,5 @@ const startServer = async () => {
     process.exit(1)
   }
 }
-
+app.get(/.*/, (req, res) => { res.sendFile(path.join(__dirname, '../../dist', 'index.html')); })
 startServer()
