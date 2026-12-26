@@ -19,7 +19,6 @@ app.use(cors({
   credentials: true
 }))
 app.use(express.static(path.join(__dirname, '../dist')));
-app.get('*', (req, res) => { res.sendFile(path.join(__dirname, '../dist', 'index.html')); });
 
 app.use(express.json())
 app.use(express.urlencoded({ extended: false }))
@@ -28,6 +27,7 @@ app.use(cookieParser())
 // Authentication routes
 app.use('/api/auth', authRoutes)
 app.use('/api/payment', paymentRoutes)
+app.get('*', (req, res) => { res.sendFile(path.join(__dirname, '../dist', 'index.html')); });
 
 // Get the currently logged-in user
 app.get('/api/auth/me', authMiddleware, async (req, res) => {
