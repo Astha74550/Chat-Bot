@@ -9,7 +9,7 @@ import Subscription from "./components/Subscription";
 const router = createBrowserRouter([
     {
         path: "/",
-        element: <App />
+        element: <Login />
     },
     {
         path: "/login",
