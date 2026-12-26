@@ -23,7 +23,7 @@ const SignUp = () => {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/auth/signup',
+        'https://chat-bot-ttan.onrender.com/api/auth/signup',
         {
           method: 'POST',
           headers: {

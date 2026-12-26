@@ -24,7 +24,7 @@ const plans = {
 }
 
 // Frontend URL
-const FRONTEND_URL = 'http://localhost:5173'
+const FRONTEND_URL = 'https://chatbot-frontend-n3py.onrender.com'
 
 
 // ============================================

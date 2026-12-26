@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 5000
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY
 
 app.use(cors({
-  origin: 'http://localhost:5173',
+  origin: 'https://chatbot-frontend-n3py.onrender.com',
   credentials: true
 }))
 app.use(express.static(path.join(__dirname, '../dist')));

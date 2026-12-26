@@ -20,7 +20,7 @@ const Dashboard = () => {
     const checkAuth = async () => {
       try {
         const response = await fetch(
-          'http://localhost:5000/api/auth/me',
+          'https://chat-bot-ttan.onrender.com/api/auth/me',
           {
             method: 'GET',
             credentials: 'include'
@@ -63,7 +63,7 @@ const Dashboard = () => {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/auth/logout',
+        'https://chat-bot-ttan.onrender.com/api/auth/logout',
         {
           method: 'POST',
           credentials: 'include'
@@ -111,7 +111,7 @@ const Dashboard = () => {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/chat',
+        'https://chat-bot-ttan.onrender.com/api/chat',
         {
           method: 'POST',
           headers: {
